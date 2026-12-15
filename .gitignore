@@ -1,4 +1,2 @@
-data/raw/*
-data/clean/*
-!data/raw/.gitkeep
-!data/clean/.gitkeep
+/data/raw/*
+reset.sh
